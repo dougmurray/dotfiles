@@ -162,3 +162,13 @@ before editing further:
    starter's own `LICENSE` and `README.md` were intentionally *not* copied
    into this repo (they describe the upstream starter template, not this
    config); this file replaces them.
+
+## Updating
+
+The update checker is turn off, in `lua/config/lazy.lua`, as this helps with updates constantly breaking plugins.
+
+When you are ready to update:
+1. Run `brew upgrade neovim`.
+2. Open Neovim and run `:Lazy sync`.
+3. If something breaks, run `"Lazy restore` to go back to the previous plugin versions.
+
